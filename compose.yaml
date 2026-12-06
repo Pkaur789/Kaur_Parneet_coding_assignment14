@@ -1,0 +1,7 @@
+services:
+  portfolio:
+    build: .
+    image: kaur-parneet-assignment14
+    container_name: Kaur_Parneet_coding_assignment14
+    ports:
+      - "127.0.0.1:5575:5575"
